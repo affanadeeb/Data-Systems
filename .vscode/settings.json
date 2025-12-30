@@ -1,0 +1,12 @@
+{
+    "files.associations": {
+        "iostream": "cpp",
+        "cmath": "cpp",
+        "complex": "cpp",
+        "*.tcc": "cpp",
+        "chrono": "cpp",
+        "fstream": "cpp",
+        "sstream": "cpp",
+        "numeric": "cpp"
+    }
+}
